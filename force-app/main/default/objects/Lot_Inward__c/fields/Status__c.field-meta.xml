@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <label>Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Auction Closed,</fullName>
+                <default>false</default>
+                <label>Auction Closed,</label>
+            </value>
+            <value>
+                <fullName>Invoiced</fullName>
+                <default>false</default>
+                <label>Invoiced</label>
+            </value>
+            <value>
+                <fullName>Inward Logged,</fullName>
+                <default>false</default>
+                <label>Inward Logged,</label>
+            </value>
+            <value>
+                <fullName>Quality Passed,</fullName>
+                <default>false</default>
+                <label>Quality Passed,</label>
+            </value>
+            <value>
+                <fullName>Ready for Auction,</fullName>
+                <default>false</default>
+                <label>Ready for Auction,</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
