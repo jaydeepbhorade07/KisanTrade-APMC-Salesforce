@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Trader_Name__c</fullName>
+    <description>Required (बोली लावणाऱ्या व्यापाऱ्याचे नाव)</description>
+    <externalId>false</externalId>
+    <label>Trader Name</label>
+    <length>100</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

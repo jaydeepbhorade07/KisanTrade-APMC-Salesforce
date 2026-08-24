@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lot_Inward__c</fullName>
+    <description>Child of Lot Inward</description>
+    <label>Lot Inward</label>
+    <referenceTo>Lot_Inward__c</referenceTo>
+    <relationshipLabel>Auction Bids</relationshipLabel>
+    <relationshipName>Auction_Bids</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>
