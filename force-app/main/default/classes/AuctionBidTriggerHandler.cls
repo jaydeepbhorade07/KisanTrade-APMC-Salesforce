@@ -56,8 +56,9 @@ public with sharing class AuctionBidTriggerHandler {
                 Decimal tolai = weight * 5;             // ₹5 per quintal
                 Decimal marketCess = grossAmount * 0.01; // 1% APMC Cess
 
-                Decimal netPayout = grossAmount - (commission + hamali + tolai);
-                Decimal totalPayable = grossAmount + marketCess;
+                // FIX: Added marketCess for deduction and all charges for addition
+                Decimal netPayout = grossAmount - (commission + hamali + tolai + marketCess);
+                Decimal totalPayable = grossAmount + commission + hamali + tolai + marketCess;
 
                 Settlement_Invoice__c invoice = new Settlement_Invoice__c();
                 invoice.Lot_Inward__c = winningBid.Lot_Inward__c;

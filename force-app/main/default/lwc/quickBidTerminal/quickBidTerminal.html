@@ -1,0 +1,28 @@
+ <template>
+    <lightning-card title="Quick Auction Bid" icon-name="custom:custom85">
+        <div class="slds-p-around_medium">
+            <lightning-input 
+                label="Trader Name" 
+                value={traderName} 
+                onchange={handleNameChange} 
+                required>
+            </lightning-input>
+            
+            <lightning-input 
+                label="Bid Amount (Per Quintal)" 
+                type="number" 
+                value={bidAmount} 
+                onchange={handleAmountChange} 
+                class="slds-m-top_small"
+                required>
+            </lightning-input>
+            
+            <lightning-button 
+                label="Submit Bid" 
+                variant="brand" 
+                onclick={handleBidSubmit} 
+                class="slds-m-top_medium slds-var-m-bottom_small slds-float_right">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>
